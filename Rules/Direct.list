@@ -1,6 +1,8 @@
 #日本甲骨文直连
 IP-CIDR,132.226.2.0/24
 IP-CIDR,155.248.161.0/24
+DOMAIN,japan1.030493.xyz
+DOMAIN,japan2.030493.xyz
 #socks5http代理直连
 #香港
 IP-CIDR,209.248.0.195/32
