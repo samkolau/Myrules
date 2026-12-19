@@ -1,8 +1,4 @@
 #日本甲骨文直连
-IP-CIDR,132.226.2.0/24
-IP-CIDR,155.248.161.0/24
-DOMAIN,japan1.030493.xyz
-DOMAIN,japan2.030493.xyz
 DOMAIN-SUFFIX,oracle.com
 DOMAIN-SUFFIX,oraclecloud.com
 #socks5http代理直连
